@@ -1,0 +1,41 @@
+body {
+    font-family: Arial, sans-serif;
+    background: white;
+    color: black;
+    padding: 20px;
+}
+
+h1 {
+    color: navy;
+}
+
+h2 {
+    color: gray;
+}
+
+.highlight-para {
+    background: #e8eef5;
+    padding: 10px;
+    border-left: 4px solid navy;
+}
+
+#key-takeaways {
+    background: navy;
+    color: white;
+    padding: 15px;
+    margin: 20px 0;
+}
+
+#key-takeaways h3 {
+    color: white;
+}
+
+img {
+    margin: 10px;
+    border: 1px solid gray;
+}
+
+.source {
+    color: gray;
+    font-size: 14px;
+}
